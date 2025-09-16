@@ -1,0 +1,19 @@
+header{
+    text-align: center;
+    background-color: deepskyblue;
+    color:yellow;
+}
+
+#customfooter{
+    text-align: center;
+    background-color: purple;
+    color: orange;
+}
+
+#first{
+    color: greenyellow;
+}
+
+.second{
+    color:orangered;
+}
