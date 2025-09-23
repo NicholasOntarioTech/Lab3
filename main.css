@@ -40,7 +40,9 @@ header {
     float: left;
     margin-right: 20px;
     margin-bottom: 16px;
+    padding: 16px;
     color: white;
+    
 }
 
 /*Media works based on some condition, and will execute something else if the condition is met*/
@@ -60,9 +62,9 @@ header {
 
 }
 
-@media(max-width: 380px){
+@media(max-width: 450px){
     .project-item{
-        width: 95%
+        width: 80%
     }
 }
 
