@@ -1,19 +1,75 @@
-header{
+header {
     text-align: center;
-    background-color: deepskyblue;
-    color:yellow;
+    background-color: lightblue;
+    color: white;
 }
 
-#customfooter{
+#customfooter {
     text-align: center;
-    background-color: purple;
-    color: orange;
+    background-color: lightblue;
+    color: black;
 }
 
-#first{
-    color: greenyellow;
+#first {
+    color: green;
 }
 
-.second{
-    color:orangered;
+.second {
+    color: orangered;
 }
+
+.element {
+    float: left;
+    margin-right: 20px;
+}
+
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.skill {
+    width: 360px;
+    background-color: aqua;
+}
+
+.project-item {
+    width: 360px;
+    background-color: orangered;
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 16px;
+    color: white;
+}
+
+/*Media works based on some condition, and will execute something else if the condition is met*/
+@media(max-width: 600px){
+    body{
+        background-color: lightgreen;
+    }
+    .project-item{
+        background-color: purple;
+    }
+}
+
+@media(min-width: 650px) and (max-width:800px){
+    body{
+        background-color: pink;
+    }
+
+}
+
+@media(max-width: 380px){
+    .project-item{
+        width: 95%
+    }
+}
+
+/* @media(min-width: 650px ){
+    body{
+        background-color: pink;
+    }
+} */
+
+/*min-height, max-height also exist*/
